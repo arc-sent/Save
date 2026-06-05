@@ -1,0 +1,22 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file: bot/.env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Europe/Amsterdam
+      - DB_PATH=/data/bot.db
+    volumes:
+      # Персистентная БД
+      - bot_data:/data
+      # Cookies для yt-dlp (необязательно, положи файл рядом с docker-compose.yml)
+      - ./cookies.txt:/app/cookies.txt:ro
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot_data:

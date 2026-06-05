@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(Start-Process python *)",
+      "Bash(python server.py)",
+      "Bash(curl -s http://localhost:5000/tasks)",
+      "PowerShell(Get-ChildItem -Recurse \"C:\\\\Users\\\\androed\\\\Desktop\\\\Новая папка \\(4\\)\\\\bot\" | Where-Object { !$_.PSIsContainer } | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\androed\\\\Desktop\\\\Новая папка \\(4\\)\\\\bot\\\\\", \"\"\\) })",
+      "Bash(curl -s http://localhost:5000/)",
+      "Bash(curl *)",
+      "Bash(python -c ' *)",
+      "Bash(timeout 12 python main.py)"
+    ]
+  }
+}

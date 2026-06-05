@@ -1,0 +1,28 @@
+# Секреты и конфигурация
+bot/.env
+cookies.txt
+
+# База данных
+*.db
+bot.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Логи
+*.log
+
+# Временные файлы бота (скачанные видео)
+/tmp/
